@@ -4,3 +4,5 @@ __pycache__/
 drive*/
 materials/
 .env
+api.log
+.demo/
